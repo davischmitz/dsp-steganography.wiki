@@ -1,4 +1,5 @@
 Steganography: hide the fact that we've sent a message
+Steganography in images is done by slightly modifying the each color plane to hide the desired data
 
 **Bibliography:**
 * https://ieeexplore.ieee.org/document/4017747
