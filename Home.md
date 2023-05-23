@@ -62,4 +62,8 @@ Valide os resultados comparando a mensagem original com a mensagem extraída da 
 
 Explicar os métodos utilizados, mostrando exemplos de imagens modificadas e resultados da extração da mensagem. 
 
+
+Transformada de fourier pode ser aplicada na etapa de pré-processamento da imagem e na extração da mensagem oculta.
+Antes de ocultar a mensagem na imagem, pode utilizar para identificar regiões de baixa frequência e esconder a mensagem nessas áreas de forma a minimizar o impacto visual na imagem final.
+Para recuperar a mensagem da imagem, também pode ser aplicada a transformada, podem ser aplicados métodos de filtragem ou outros algoritmos de processamento de frequência. 
  
