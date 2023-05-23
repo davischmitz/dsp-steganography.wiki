@@ -2,6 +2,7 @@ Steganography: hide the fact that we've sent a message
 Steganography in images is done by slightly modifying the each color plane to hide the desired data
 
 **Bibliography:**
+* https://github.com/gunjannandy/steganography
 * https://ieeexplore.ieee.org/document/4017747
 * https://ieeexplore.ieee.org/document/9335027
 * https://www.youtube.com/watch?v=TWEXCYQKyDc
@@ -72,5 +73,6 @@ Para recuperar a mensagem da imagem, também pode ser aplicada a transformada, p
 
 Métodos matemáticos para esconder mensagens em imagens:
 - Discrete Cosine Transform (DCT)
-- Transformada de Fourier
+- Discrete Fourier Transform (DFT)
+- Discrete Wavelet Transform (DWT)
  
