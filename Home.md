@@ -4,6 +4,7 @@ Steganography in images is done by slightly modifying the each color plane to hi
 **Bibliography:**
 * https://github.com/gunjannandy/steganography
 * https://github.com/LudicrousWhale/ImageSteganography
+* https://www.kaggle.com/code/manuelkraus89/steganography-for-beginners/notebook
 * https://wavelets.pybytes.com/
 * https://pywavelets.readthedocs.io/en/latest/ref/dwt-discrete-wavelet-transform.html
 * https://ieeexplore.ieee.org/document/4017747
