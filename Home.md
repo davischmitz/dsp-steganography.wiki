@@ -75,4 +75,9 @@ Métodos matemáticos para esconder mensagens em imagens:
 - Discrete Cosine Transform (DCT)
 - Discrete Fourier Transform (DFT)
 - Discrete Wavelet Transform (DWT)
+
+
+Utilizar wavelet morlet
+Escolher as wavelet mother
+Como iremos aplicar várias etapas, fica difícil alguém descobrir o que foi escondido na imagem pois necessita saber exatamente em qual ordem foi aplicado o que
  
