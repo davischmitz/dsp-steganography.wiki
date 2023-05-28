@@ -9,6 +9,7 @@ Steganography in images is done by slightly modifying the each color plane to hi
 * https://pywavelets.readthedocs.io/en/latest/ref/dwt-discrete-wavelet-transform.html
 * https://ieeexplore.ieee.org/document/4017747
 * https://ieeexplore.ieee.org/document/9335027
+* https://research.ijcaonline.org/volume68/number3/pxc3886848.pdf
 * https://www.youtube.com/watch?v=TWEXCYQKyDc
 
 
