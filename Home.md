@@ -12,7 +12,7 @@ Steganography in images is done by slightly modifying the each color plane to hi
 * https://research.ijcaonline.org/volume68/number3/pxc3886848.pdf
 * https://www.youtube.com/watch?v=TWEXCYQKyDc
 
-**Wavelet in Python
+**Wavelets in Python:**
 * https://www.youtube.com/watch?v=eJLF9HeZA8I
 
 
