@@ -1,21 +1,6 @@
 Steganography: hide the fact that we've sent a message
 Steganography in images is done by slightly modifying the each color plane to hide the desired data
 
-**Bibliography:**
-* https://github.com/gunjannandy/steganography
-* https://github.com/LudicrousWhale/ImageSteganography
-* https://www.kaggle.com/code/manuelkraus89/steganography-for-beginners/notebook
-* https://wavelets.pybytes.com/
-* https://pywavelets.readthedocs.io/en/latest/ref/dwt-discrete-wavelet-transform.html
-* https://ieeexplore.ieee.org/document/4017747
-* https://ieeexplore.ieee.org/document/9335027
-* https://research.ijcaonline.org/volume68/number3/pxc3886848.pdf
-* https://www.youtube.com/watch?v=TWEXCYQKyDc
-
-**Wavelets in Python:**
-* https://www.youtube.com/watch?v=eJLF9HeZA8I
-
-
 **Roteiro sugerido para metodologia:**
 - Passo 1: Preparação e Ambiente de Desenvolvimento 
 
