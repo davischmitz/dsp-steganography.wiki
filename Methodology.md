@@ -57,10 +57,28 @@ Explicar os métodos utilizados, mostrando exemplos de imagens modificadas e res
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Utilizar:
+
 wavelet morlet
+
 Discrete Wavelet Transform (DWT)
+
 Escolher as wavelets mother
+
 Como iremos aplicar várias etapas, fica difícil alguém descobrir o que foi escondido na imagem pois necessita saber exatamente em qual ordem foi aplicado o que
  
 
