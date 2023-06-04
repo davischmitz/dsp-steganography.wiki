@@ -8,7 +8,7 @@
 * https://research.ijcaonline.org/volume68/number3/pxc3886848.pdf
 
 **Wavelets mathematical concept**
-* * https://www.youtube.com/watch?v=TWEXCYQKyDc
+* https://www.youtube.com/watch?v=TWEXCYQKyDc
 
 **Wavelets in Python:**
 * https://www.youtube.com/watch?v=eJLF9HeZA8I
