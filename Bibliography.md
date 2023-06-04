@@ -9,6 +9,7 @@
 
 **Wavelets in Python:**
 * https://www.youtube.com/watch?v=eJLF9HeZA8I
+* Python wavelets notebook https://github.com/dynamicslab/databook_python/blob/master/CH02/CH02_SEC06_4_Wavelet.ipynb
 
 **Steganography**
 * https://www.youtube.com/watch?v=TWEXCYQKyDc
