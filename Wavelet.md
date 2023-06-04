@@ -12,3 +12,19 @@ Figure 1 - Wavelet samples
 Source: Continuum Mechanics, 2023
 
 https://www.continuummechanics.org/wavelets.html
+
+----
+
+discrete wave, onda discreta: 
+
+- finitos pontos amostrais em um intervalo de tempo
+- utilização de somatório para descobrir o número total de pontos
+- modelo digital
+
+continuous wave, onda contínua: 
+
+- infinitos pontos amostrais em um intervalo de tempo
+- utilização de integral média para descobrir o número médio de pontos
+- modelo eletrônico
+
+----
