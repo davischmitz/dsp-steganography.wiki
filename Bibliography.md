@@ -7,14 +7,16 @@
 * https://ieeexplore.ieee.org/document/9335027
 * https://research.ijcaonline.org/volume68/number3/pxc3886848.pdf
 
+**Wavelets mathematical concept**
+* * https://www.youtube.com/watch?v=TWEXCYQKyDc
+
 **Wavelets in Python:**
 * https://www.youtube.com/watch?v=eJLF9HeZA8I
-* Python wavelets notebook https://github.com/dynamicslab/databook_python/blob/master/CH02/CH02_SEC06_4_Wavelet.ipynb
 
 **Steganography**
-* https://www.youtube.com/watch?v=TWEXCYQKyDc
+* https://www.youtube.com/watch?v=jnxqHcObNK4&t=1531s
 
 **Repositories:**
 * https://github.com/gunjannandy/steganography
 * https://github.com/LudicrousWhale/ImageSteganography
-
+* [Python Wavelets Notebook](https://github.com/dynamicslab/databook_python/blob/master/CH02/CH02_SEC06_4_Wavelet.ipynb)
