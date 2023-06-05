@@ -1,3 +1,13 @@
+A Transformada de Fourier representa dados como uma soma de ondas de seno que não são localizadas no espaço ou tempo, essas ondas oscilam "para sempre".
+
+Para analizar com precisão sinais e imagens que possuem mudanças abruptas, nós precisamos utilizar uma classe de funções que são bem localizadas no tempo e frequência: as wavelets.
+
+----
+
+Wavelet é uma onda de decaimento rápido com oscilação que tem média zero, ao contrário de sinusoides que se estendem ao infinito, uma onda existe por uma duração finita.
+
+----
+
 * função matemática que é usada para analisar sinais complexos e dados variáveis no tempo
 * espécie de "pequena onda" que pode ser esticada ou comprimida para se ajustar a diferentes partes de um sinal
 * pode capturar informações sobre diferentes escalas de tempo em um sinal
