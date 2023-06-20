@@ -2,5 +2,5 @@
 * [Wavelet](https://github.com/alinenunessouza/dsp-steganography/wiki/Wavelet)
 * [Discrete Wavelet Transform (DWT)](https://github.com/alinenunessouza/dsp-steganography/wiki/Discrete-Wavelet-Transform-(DWT))
 * [Morlet wavelet](https://github.com/alinenunessouza/dsp-steganography/wiki/Morlet-wavelet)
-* [Methodology](https://github.com/alinenunessouza/dsp-steganography/wiki/Methodology)
+* [Singular Value Decomposition](Singular-Value-Decomposition-(SVD))
 * [Bibliography](https://github.com/alinenunessouza/dsp-steganography/wiki/Bibliography)
