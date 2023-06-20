@@ -1,7 +1,18 @@
 * é a transformada correspondente à transformada contínua de wavelet para funções discretas. Esta transformada é utilizada para analisar sinais digitais, e também na compressão de imagens digitais
 
----
+----
 
+![image](https://github.com/alinenunessouza/dsp-steganography/assets/72985725/01d9596a-25e2-4888-b5e0-6bce21876014)
+
+Figure 1 - DWT [2]
+
+----
+
+* Extração de características relevantes das imagens
+
+* Wavelets de Daubechies possuem propriedades de localização espacial e frequencial, permitindo uma representação precisa de detalhes importantes
+
+---
 
 * can deal with discrete signal and can be implemented easily with digital circuit
 
@@ -17,15 +28,10 @@
 
 * discrete wavelet transform is superior to Fourier transform and short time Fourier transform
 
-Y. Wang, Z. Li, C. Wang, L. Feng and Z. Zhang, "Implementation of discrete wavelet transform," 2014 12th IEEE International Conference on Solid-State and Integrated Circuit Technology (ICSICT), Guilin, China, 2014, pp. 1-3, doi: 10.1109/ICSICT.2014.7021561.
+[1]
 
-----
+---
 
-Figure 1 - DWT
+[1] Y. Wang, Z. Li, C. Wang, L. Feng and Z. Zhang, "Implementation of discrete wavelet transform," 2014 12th IEEE International Conference on Solid-State and Integrated Circuit Technology (ICSICT), Guilin, China, 2014, pp. 1-3, doi: 10.1109/ICSICT.2014.7021561.
 
-![image](https://github.com/alinenunessouza/dsp-steganography/assets/72985725/01d9596a-25e2-4888-b5e0-6bce21876014)
-
-Source:
-Yinxia Liu, Weidong Zhou, Qi Yuan and Shuangshuang Chen, "Automatic seizure detection using wavelet transform and SVM in long-term intracranial EEG", IEEE Transactions on Neural Systems and Rehabilition Engineering, vol. 20, no. 6, pp. 749-755, November. 2012.
-
-https://ieeexplore.ieee.org/document/7021561
+[2] Yinxia Liu, Weidong Zhou, Qi Yuan and Shuangshuang Chen, "Automatic seizure detection using wavelet transform and SVM in long-term intracranial EEG", IEEE Transactions on Neural Systems and Rehabilition Engineering, vol. 20, no. 6, pp. 749-755, November. 2012 Available at: https://ieeexplore.ieee.org/document/7021561
